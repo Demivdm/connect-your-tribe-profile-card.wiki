@@ -4,4 +4,7 @@ WelKom! Bekijk hier mijn wiki👀
 
 * [Ontwerpen✏](https://github.com/Demivdm/connect-your-tribe-profile-card/wiki/Ontwerpen%E2%9C%8F)
 
+* [Bouwen🛠](https://github.com/Demivdm/connect-your-tribe-profile-card/wiki/Bouwen%F0%9F%9B%A0)
+
 * [Integreren📥](https://github.com/Demivdm/connect-your-tribe-profile-card/wiki/Integreren%F0%9F%93%A5)
+
