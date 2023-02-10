@@ -8,3 +8,5 @@ WelKom! Bekijk hier mijn wiki👀
 
 * [Integreren📥](https://github.com/Demivdm/connect-your-tribe-profile-card/wiki/Integreren%F0%9F%93%A5)
 
+* [Testen🧩](https://github.com/Demivdm/connect-your-tribe-profile-card/wiki/Testen%F0%9F%A7%A9)
+
